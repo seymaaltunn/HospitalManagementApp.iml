@@ -33,9 +33,9 @@ Projeyi çalıştırın. (Run ile)
 -Demo Giriş Bilgileri
 
 Rol,Kullanıcı Adı,Şifre,Not
-Doktor,doktor,1234,"Branş: Kardiyoloji, Dr. Ali Veli"
-Hasta,hasta,1234,İsim: Ahmet Yılmaz
+*/Doktor,doktor,1234,"Branş: Kardiyoloji, Dr. Ali Veli"
+*/Hasta,hasta,1234,İsim: Ahmet Yılmaz
 
 
-[Projeyi GitHub’da Görüntüle](https://github.com/5210505034)
+Projeye ait ER, Use Case ve Sequence diyagramları (https://github.com/5210505034) tarafından yapılmıştır.
 
